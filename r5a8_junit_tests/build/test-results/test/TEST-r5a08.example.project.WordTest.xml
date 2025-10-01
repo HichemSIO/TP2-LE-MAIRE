@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="r5a08.example.project.WordTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2025-10-01T14:18:31" hostname="einfolearning" time="0.011">
+  <properties/>
+  <testcase name="should_check_one_incorrect_letter()" classname="r5a08.example.project.WordTest" time="0.01"/>
+  <testcase name="should_check_one_correct_letter()" classname="r5a08.example.project.WordTest" time="0.001"/>
+  <system-out><![CDATA[le mot est  INCORRECT
+Le mot est correcte
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
